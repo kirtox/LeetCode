@@ -52,7 +52,7 @@
 
 | 順序 | LeetCode | 題目 | 難度 | 題型 | 完成 | 重刷 | 狀態 | 耗時 | 卡點 / 筆記 |
 | ---: | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 23 | 100 | Same Tree | Easy | Tree / DFS | ☐ | ☐ | Todo |  |  |
+| 23 | 100 | Same Tree | Easy | Tree / DFS | ☑ | ☑ | Solved |  |  |
 | 24 | 98 | Validate Binary Search Tree | Medium | Tree / DFS | ☐ | ☐ | Todo |  |  |
 | 25 | 235 | Lowest Common Ancestor of a Binary Search Tree | Medium | Tree | ☐ | ☐ | Todo |  |  |
 | 26 | 230 | Kth Smallest Element in a BST | Medium | Tree / Inorder | ☐ | ☐ | Todo |  |  |
